@@ -3,14 +3,12 @@
 // pintasan tetap bisa dibuka saat offline. Halaman Gemini sendiri TIDAK
 // di-cache: chat Gemini selalu butuh koneksi dan login akun Google.
 
-const CACHE = "gemini-launcher-v1";
+const CACHE = "gemini-launcher-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png",
+  "./icons/icon.svg",
 ];
 
 self.addEventListener("install", (event) => {
