@@ -1,0 +1,11 @@
+# Berkas sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Tidak ada build step — PWA ini statis murni.
+node_modules/
+
+# Ikon PNG dihasilkan dari icons/icons.b64.json (scripts/build-icons.py)
+icons/*.png
